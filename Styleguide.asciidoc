@@ -1,0 +1,24 @@
+----
+HTML
+* Indentation: 2 Spaces
+* Line-break: 80 Characters
+* Commenting: Every function/method. Or code block containing logic
+<!-- Code-block comments  -->
+----
+----
+CSS:
+* Indentation: 2 Spaces
+* Line-break: 80 Characters
+* Commenting: Every code-block or deeper logical structure
+/*-------------------------------------------------------------------------------
+         Code-block comments
+---------------------------------------------------------------------------------*/
+----
+----
+JavaScript:
+* Indentation: 2 Spaces
+* Line-break: 80 Characters
+* Commenting: Elements/code-blocks that stands out
+/*-------------------------------------------------------------------------------
+	Code-block comments
+---------------------------------------------------------------------------------*/
