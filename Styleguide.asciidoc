@@ -93,3 +93,12 @@ JavaScript:
 /*---------------------------------------------------------
         # Hash-tag for JS
 -----------------------------------------------------------*/
+----
+== Development
+____
+Development mainly happens in either Chrome or Firefox. 
+____
+____
+Site/functionality should be tested in Chrome, Firefox, IE 10+, Edge, Safari & Opera. 
+More testing is always welcome but these are the main browsers to aim for. 
+____
