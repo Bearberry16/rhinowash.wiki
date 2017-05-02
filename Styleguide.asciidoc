@@ -37,9 +37,17 @@ Vector Magic
 ____
 Vector-tracing of bitmaps images (THE best there is). Available both for Mac and PC, so give the Bearberry department a shout and you shall receive it.
 ____
+Photoshop & Lightroom
+____
+Bitmap creation/manipulation is done in Photoshop or equivalent(CorelDraw). But created/edited bitmaps should always be in native psd-files (smoother transitions between designs and happier customers).
+____
+Illustrator
+____
+Vector-creation/editing is done in Illustrator or equivalent (GIMP 2, Inkscape, CorelDraw). But created/edited vector-graphics should always be in native ai-files(eps and other file-formats are a hassle and some beginning to be outdated).
+____
 
 
-== Methodologies
+== Methodologies/Libraries
 
 Vanilla JS - # Regular JavaScript with no excessive library. We will use it as long as possible and working hours wont suffer extensively.
 
@@ -60,7 +68,7 @@ Babel - JavaScript Compiler. Translates ECMAScript 6 to previous compatible code
 _____
 _____
 
-= Coding
+== Coding/Standards
 ----
 HTML
 * Indentation: 2 Spaces
@@ -74,7 +82,7 @@ CSS:
 * Line-break: 80 Characters
 * Commenting: Every code-block or deeper logical structure
 /*--------------------------------------------------------
-         # Code-block comments
+         * asterisk for CSS
 ----------------------------------------------------------*/
 ----
 ----
@@ -83,5 +91,5 @@ JavaScript:
 * Line-break: 80 Characters
 * Commenting: Elements/code-blocks that stands out
 /*---------------------------------------------------------
-        # Code-block comments
+        # Hash-tag for JS
 -----------------------------------------------------------*/
