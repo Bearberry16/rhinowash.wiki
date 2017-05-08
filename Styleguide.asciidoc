@@ -7,7 +7,7 @@ ____
 ____ 
 # Make sure there are .png, .jpg, .svg files available for all designfiles (for testing purposes).
 ____ 
-==== Text 
+==== Text: 
 ____ 
 # Text documents should be converted to .pdf (so all memebers can read it).
 ____ 
